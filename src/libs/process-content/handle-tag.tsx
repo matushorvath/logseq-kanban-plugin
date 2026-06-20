@@ -34,7 +34,7 @@ const processMatchedTag = (
 export const handleTag = (
   str: ReactNode[] | string,
   name: string,
-): ReactNode[] | string => {
+): ReactNode[] => {
   // With brackets: [[ followed by any characters up to the next ]]
   const rxBracketTagRef = /#\[\[((?:[^\]]|\][^\]])*)\]\]/gu;
   str = reactStringReplace(str, rxBracketTagRef,
